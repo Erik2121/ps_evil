@@ -90,6 +90,7 @@ main{
 }
 footer{
     background: #14213d;
+    color: #faf9f9;
     display: flex;
     justify-content: space-evenly;
     padding: 10px 0 10px 0;
@@ -122,7 +123,11 @@ footer li span{
    line-height: 3rem;
  }
  header{
-   height: 300px;
+   height: auto;
+   padding-bottom: 30px;
+ }
+ main{
+   height: auto;
  }
  .main-container{
    flex-wrap: wrap;
